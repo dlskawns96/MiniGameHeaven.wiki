@@ -64,7 +64,7 @@
 
 * 10/28 : 3 min presentation.
 
-* 10/31~11/3 : Proposal meeting with TA Class A.
+* 10/31~11/3 : Proposal meeting with TA.
 
 * 11/4 : Resubmit Project Proposal.
 
