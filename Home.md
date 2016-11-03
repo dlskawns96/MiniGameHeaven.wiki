@@ -13,7 +13,7 @@
 
 ***
 # Description of project
-* _Anyone who want time killing enjoy and play each other by this project_
+* _Anyone who want time killing enjoy and play each other by format of this project_
 
 ***
 # Contents
@@ -32,14 +32,24 @@
 **5. Waiting room**
 > If anyone who just wait for something or do nothing can stay in waiting room and chat with others.
 
+**6. Variety chatting function**
+> User can be blocked, if user type the word or letter which displayed at the top of chatting room.
+> or something exciting unthinkable functions.
+
+**7. Clover item**
+> Clover item for unpacking games. User can get clover by game or chatting.
+
 ***
 # Key features
 * Chatting room
-> User can send images, texts and emoticons.
+> User can send images, texts and emoticons. User can use variety functions of chat.
 
-* Mafia game
+* Mafia game and mini games
 > Mafia game which very famous game in real world is implemented by chatting format.
-   So players can exciting and interesting. 
+   So players can exciting and interesting when chat is boring.
+
+* Benefits
+> User can get benefits item by any where of this format. 
 
 ***
 # Required technology for implementation
