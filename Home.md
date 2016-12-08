@@ -16,5 +16,5 @@
 
 [OMOK game](https://github.com/dlskawns96/MiniGameHeaven/wiki/Omok)  
 
-[Credit](https://github.com/dlskawns96/MiniGameHeaven/wiki/Member-Information)
+[Credit](https://github.com/dlskawns96/MiniGameHeaven/wiki/Credit)
 
