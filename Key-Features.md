@@ -5,6 +5,6 @@
 <p>3. You can check the list of participants in real time</p>
 
 ##Games
-###Omok
+###[Omok](https://github.com/dlskawns96/MiniGameHeaven/wiki/Omok)
 ###Mafia Game 
 
