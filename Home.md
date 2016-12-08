@@ -4,8 +4,6 @@
 # Summary
 * _Anyone who want time killing time enjoy and play each other by format of this project_
 
-[our Demo video ](www.youtube.com)  
-
 [Proposal information](https://github.com/dlskawns96/MiniGameHeaven/wiki/Proposal)  
 
 [Database relation](https://github.com/dlskawns96/MiniGameHeaven/wiki/Databases)  
