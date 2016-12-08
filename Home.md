@@ -16,4 +16,3 @@
 
 [OMOK game](https://github.com/dlskawns96/MiniGameHeaven/wiki/Omok)
 
-our final report is [Here](https://github.com/dlskawns96/MiniGameHeaven/wiki/Final-report)
