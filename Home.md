@@ -5,9 +5,6 @@
 # Summary
 * _Anyone who want time killing enjoy and play each other by format of this project_
 
-# Description of project
-* _Anyone who want time killing enjoy and play each other by format of this project_
-
 [our Demo video ](www.youtube.com)
 
 [Key Features](https://github.com/dlskawns96/MiniGameHeaven/wiki/Key-Features)
