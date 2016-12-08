@@ -1,0 +1,10 @@
+#Key Features
+##Chatting
+<p>1. You can chat with other participants</p>
+<p>2. You can whisper to someone you want</p>
+<p>3. You can check the list of participants in real time</p>
+
+##Games
+###Omok
+###Mafia Game 
+
