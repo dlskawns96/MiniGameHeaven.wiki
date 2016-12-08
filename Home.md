@@ -3,7 +3,7 @@
 ***
 
 # Summary
-* _Anyone who want time killing enjoy and play each other by format of this project_
+* _Anyone who want time killing time enjoy and play each other by format of this project_
 
 [our Demo video ](www.youtube.com)
 
