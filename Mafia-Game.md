@@ -16,3 +16,6 @@
 
  'Manage gamers and rules equitably'
 ***
+* Demo Video Clip
+
+ [https://www.youtube.com/watch?v=tS5hc5kHte4](youtubelink)
