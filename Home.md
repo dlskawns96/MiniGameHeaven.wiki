@@ -14,5 +14,7 @@
 
 [MAFIA game](https://github.com/dlskawns96/MiniGameHeaven/wiki/Mafia-Game)
 
-[OMOK game](https://github.com/dlskawns96/MiniGameHeaven/wiki/Omok)
+[OMOK game](https://github.com/dlskawns96/MiniGameHeaven/wiki/Omok)  
+
+[Credit](https://github.com/dlskawns96/MiniGameHeaven/wiki/Member-Information)
 
