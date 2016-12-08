@@ -28,4 +28,4 @@
 # OMOK client side UML diagram
 
 # Demo Video Clip
-[https://www.youtube.com/watch?v=JEx-50K-Vog](youtubelink)
+[YouTube Link](https://www.youtube.com/watch?v=JEx-50K-Vog)
