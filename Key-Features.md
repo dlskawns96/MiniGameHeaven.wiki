@@ -6,5 +6,5 @@
 
 ##Games
 ###[Omok](https://github.com/dlskawns96/MiniGameHeaven/wiki/Omok)
-###Mafia Game 
+###[Mafia Game](https://github.com/dlskawns96/MiniGameHeaven/wiki/Mafia-Game) 
 
